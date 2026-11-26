@@ -1,0 +1,6 @@
+variavel = input('Digite uma palavra ou codigo: ')
+print(f'Qual e o tipo? {type(variavel)}')
+print(f'Esta em maiusculo? {variavel.isupper()}')
+print(f'Esta em minusculo? {variavel.islower()}')
+print(f'Contem apenas letras? {variavel.isalpha()}')
+print(f'Contem apenas numeros? {variavel.isnumeric()}')
