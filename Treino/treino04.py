@@ -1,0 +1,5 @@
+nome = input('Digite seu nome completo: ').upper()
+print(f'Seu nome: {nome.rstrip().lstrip()}')
+print(f'Total de letras sem os espaços: {len(nome.replace(' ',''))}')
+print(f'Seu primeiro nome: {nome.split()[0]}, total de letras {len(nome.split()[0])}')
+print(f'O nome da pessoa tem silva? {"SILVA" in nome}')
